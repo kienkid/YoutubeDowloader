@@ -11,6 +11,13 @@ Make sure you have Python installed, then install the required packages:
 ```bash
 pip install pytubefix moviepy==1.0.3 tqdm
 ```
+
+or
+
+```bash
+py -m pip install pytubefix moviepy==1.0.3 tqdm
+```
+
 ## 🚀 How to Use
 
 ```bash
